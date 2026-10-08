@@ -1,0 +1,24 @@
+{
+  "name": "JOBBOOKED Complete Visual & Design Bundle",
+  "version": "1.0.0",
+  "brand": "JOBBOOKED",
+  "tagline": "Get found. Get trusted. Get booked.",
+  "primary_verticals": [
+    "HVAC",
+    "Plumbing"
+  ],
+  "future_verticals": [
+    "Electrical",
+    "Roofing",
+    "Pest Control",
+    "Garage Door",
+    "Landscaping",
+    "Cleaning",
+    "Remodeling",
+    "Handyman",
+    "Appliance Repair",
+    "General Contractors",
+    "Commercial Home Services"
+  ],
+  "generated": "2026-10-08"
+}

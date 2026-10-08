@@ -1,0 +1,11 @@
+{
+  "background": "#070B12",
+  "backgroundSecondary": "#0D1420",
+  "text": "#F7F9FC",
+  "muted": "#A8B3C2",
+  "blue": "#28B8FF",
+  "cyan": "#57D8FF",
+  "amber": "#FFB84D",
+  "success": "#31D69B",
+  "danger": "#FF5B65"
+}

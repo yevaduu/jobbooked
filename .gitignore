@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+npm-debug.log*
+tmp/
+temp/
+
+# Python e2e caches
+__pycache__/
+.pytest_cache/
+e2e/screenshots/
+
+# Bundle archive (kept locally until deployment; not part of production app)
+JOBBOOKED-BUNDLE.zip

@@ -1,0 +1,590 @@
+[
+  {
+    "filename": "ai-image-prompts/README.md",
+    "type": "md",
+    "bytes": 381,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/team.txt",
+    "type": "txt",
+    "bytes": 319,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/customer-consultation.txt",
+    "type": "txt",
+    "bytes": 267,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/hvac-hero.txt",
+    "type": "txt",
+    "bytes": 561,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/emergency-plumbing.txt",
+    "type": "txt",
+    "bytes": 321,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/hvac-repair.txt",
+    "type": "txt",
+    "bytes": 334,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/before-after-hvac.txt",
+    "type": "txt",
+    "bytes": 310,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/premium-roofing.txt",
+    "type": "txt",
+    "bytes": 248,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "ai-image-prompts/plumbing-hero.txt",
+    "type": "txt",
+    "bytes": 334,
+    "category": "ai-image-prompts",
+    "priority": "support"
+  },
+  {
+    "filename": "icons/system/jobbooked-close.svg",
+    "type": "svg",
+    "bytes": 198,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-star.svg",
+    "type": "svg",
+    "bytes": 252,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-camera.svg",
+    "type": "svg",
+    "bytes": 236,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-thermostat.svg",
+    "type": "svg",
+    "bytes": 264,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-bug.svg",
+    "type": "svg",
+    "bytes": 262,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-quote.svg",
+    "type": "svg",
+    "bytes": 264,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-truck.svg",
+    "type": "svg",
+    "bytes": 270,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-menu.svg",
+    "type": "svg",
+    "bytes": 201,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-water-heater.svg",
+    "type": "svg",
+    "bytes": 254,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-check.svg",
+    "type": "svg",
+    "bytes": 192,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-arrow-right.svg",
+    "type": "svg",
+    "bytes": 199,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-location.svg",
+    "type": "svg",
+    "bytes": 257,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-booking.svg",
+    "type": "svg",
+    "bytes": 261,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-leads.svg",
+    "type": "svg",
+    "bytes": 288,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-analytics.svg",
+    "type": "svg",
+    "bytes": 222,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-clock.svg",
+    "type": "svg",
+    "bytes": 220,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-bolt.svg",
+    "type": "svg",
+    "bytes": 208,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-home.svg",
+    "type": "svg",
+    "bytes": 220,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-electrical.svg",
+    "type": "svg",
+    "bytes": 208,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-search.svg",
+    "type": "svg",
+    "bytes": 225,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-roof.svg",
+    "type": "svg",
+    "bytes": 228,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-filter.svg",
+    "type": "svg",
+    "bytes": 201,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-phone.svg",
+    "type": "svg",
+    "bytes": 259,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-toolbox.svg",
+    "type": "svg",
+    "bytes": 258,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-upload.svg",
+    "type": "svg",
+    "bytes": 206,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-shield.svg",
+    "type": "svg",
+    "bytes": 247,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-calendar.svg",
+    "type": "svg",
+    "bytes": 247,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-pipe.svg",
+    "type": "svg",
+    "bytes": 228,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-handyman.svg",
+    "type": "svg",
+    "bytes": 269,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-leaf.svg",
+    "type": "svg",
+    "bytes": 256,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-spark.svg",
+    "type": "svg",
+    "bytes": 235,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/system/jobbooked-wrench.svg",
+    "type": "svg",
+    "bytes": 247,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-electrical.svg",
+    "type": "svg",
+    "bytes": 208,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-cleaning.svg",
+    "type": "svg",
+    "bytes": 235,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-landscaping.svg",
+    "type": "svg",
+    "bytes": 256,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-handyman.svg",
+    "type": "svg",
+    "bytes": 269,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-roofing.svg",
+    "type": "svg",
+    "bytes": 228,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-pest-control.svg",
+    "type": "svg",
+    "bytes": 262,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-hvac.svg",
+    "type": "svg",
+    "bytes": 264,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-garage-door.svg",
+    "type": "svg",
+    "bytes": 220,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-plumbing.svg",
+    "type": "svg",
+    "bytes": 228,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "icons/services/jobbooked-service-water-heater.svg",
+    "type": "svg",
+    "bytes": 254,
+    "category": "icons",
+    "priority": "core"
+  },
+  {
+    "filename": "config/design-tokens/tokens.json",
+    "type": "json",
+    "bytes": 831,
+    "category": "config",
+    "priority": "core"
+  },
+  {
+    "filename": "config/design-tokens/tokens.css",
+    "type": "css",
+    "bytes": 268,
+    "category": "config",
+    "priority": "core"
+  },
+  {
+    "filename": "docs/implementation/claim-checklist.md",
+    "type": "md",
+    "bytes": 380,
+    "category": "docs",
+    "priority": "core"
+  },
+  {
+    "filename": "docs/implementation/frontend-notes.md",
+    "type": "md",
+    "bytes": 724,
+    "category": "docs",
+    "priority": "core"
+  },
+  {
+    "filename": "docs/design-system/components.md",
+    "type": "md",
+    "bytes": 775,
+    "category": "docs",
+    "priority": "core"
+  },
+  {
+    "filename": "docs/content-architecture/site-map.md",
+    "type": "md",
+    "bytes": 956,
+    "category": "docs",
+    "priority": "core"
+  },
+  {
+    "filename": "docs/brand-guide/brand-guide.md",
+    "type": "md",
+    "bytes": 563,
+    "category": "docs",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/colors/colors.css",
+    "type": "css",
+    "bytes": 349,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/colors/colors.json",
+    "type": "json",
+    "bytes": 219,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/logos/jobbooked-logo-light-1200x240.png",
+    "type": "png",
+    "bytes": 21364,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/logos/jobbooked-logo-light.svg",
+    "type": "svg",
+    "bytes": 791,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/logos/jobbooked-logo-dark-1200x240.png",
+    "type": "png",
+    "bytes": 21598,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/logos/jobbooked-symbol.svg",
+    "type": "svg",
+    "bytes": 600,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/logos/jobbooked-symbol-512x512.png",
+    "type": "png",
+    "bytes": 14800,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/logos/jobbooked-logo-dark.svg",
+    "type": "svg",
+    "bytes": 796,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/favicon/favicon.svg",
+    "type": "svg",
+    "bytes": 600,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "brand/typography/typography.md",
+    "type": "md",
+    "bytes": 375,
+    "category": "brand",
+    "priority": "core"
+  },
+  {
+    "filename": "ui/dashboard/jobbooked-dashboard-preview.svg",
+    "type": "svg",
+    "bytes": 3654,
+    "category": "ui",
+    "priority": "support"
+  },
+  {
+    "filename": "ui/dashboard/jobbooked-dashboard-preview-1920x1200.png",
+    "type": "png",
+    "bytes": 102147,
+    "category": "ui",
+    "priority": "support"
+  },
+  {
+    "filename": "ui/forms/jobbooked-ui-kit-1920x1440.png",
+    "type": "png",
+    "bytes": 97547,
+    "category": "ui",
+    "priority": "support"
+  },
+  {
+    "filename": "ui/forms/jobbooked-ui-kit.svg",
+    "type": "svg",
+    "bytes": 3464,
+    "category": "ui",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/patterns/jobbooked-grid.svg",
+    "type": "svg",
+    "bytes": 264,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/patterns/jobbooked-dots.svg",
+    "type": "svg",
+    "bytes": 630,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/social/jobbooked-instagram-1080x1080.jpg",
+    "type": "jpg",
+    "bytes": 80898,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/social/jobbooked-linkedin-1584x396.jpg",
+    "type": "jpg",
+    "bytes": 47191,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/social/jobbooked-youtube-2560x1440.jpg",
+    "type": "jpg",
+    "bytes": 156758,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/backgrounds/jobbooked-light-technical-4k.jpg",
+    "type": "jpg",
+    "bytes": 731313,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/backgrounds/jobbooked-hero-dark-grid-4k.jpg",
+    "type": "jpg",
+    "bytes": 793626,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/backgrounds/jobbooked-hero-cyan-architecture-4k.jpg",
+    "type": "jpg",
+    "bytes": 801565,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/backgrounds/jobbooked-hero-amber-emergency-4k.jpg",
+    "type": "jpg",
+    "bytes": 821158,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/heroes/jobbooked-modern-home-service-4k-3840x2160.png",
+    "type": "png",
+    "bytes": 218513,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/heroes/jobbooked-modern-home-service-4k.svg",
+    "type": "svg",
+    "bytes": 1837,
+    "category": "assets",
+    "priority": "support"
+  },
+  {
+    "filename": "assets/open-graph/jobbooked-og-1200x630.jpg",
+    "type": "jpg",
+    "bytes": 71366,
+    "category": "assets",
+    "priority": "support"
+  }
+]

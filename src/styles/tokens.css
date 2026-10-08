@@ -1,0 +1,32 @@
+/* JobBooked design tokens — GENERATED from config/design-tokens/tokens.json (source of truth). Hyphenated names. */
+:root {
+  --jb-color-bg: #070B12;
+  --jb-color-bg2: #0D1420;
+  --jb-color-text: #F7F9FC;
+  --jb-color-muted: #A8B3C2;
+  --jb-color-blue: #28B8FF;
+  --jb-color-cyan: #57D8FF;
+  --jb-color-amber: #FFB84D;
+  --jb-color-success: #31D69B;
+  --jb-color-danger: #FF5B65;
+  --jb-radius-sm: 10px;
+  --jb-radius-md: 16px;
+  --jb-radius-lg: 24px;
+  --jb-radius-xl: 32px;
+  --jb-radius-pill: 999px;
+  --jb-space-1: 4px;
+  --jb-space-2: 8px;
+  --jb-space-3: 12px;
+  --jb-space-4: 16px;
+  --jb-space-5: 20px;
+  --jb-space-6: 24px;
+  --jb-space-8: 32px;
+  --jb-space-10: 40px;
+  --jb-space-12: 48px;
+  --jb-space-16: 64px;
+  --jb-space-20: 80px;
+  --jb-space-24: 96px;
+  --jb-shadow-sm: 0 8px 24px rgba(0,0,0,.18);
+  --jb-shadow-md: 0 16px 48px rgba(0,0,0,.24);
+  --jb-shadow-lg: 0 24px 80px rgba(0,0,0,.35);
+}

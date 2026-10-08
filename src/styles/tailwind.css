@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: dark; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: var(--jb-color-blue); color: #070B12; }
+  :focus-visible {
+    outline: 2px solid var(--jb-color-cyan);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  h1, h2, h3 { letter-spacing: -0.02em; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8 2xl:max-w-[1440px]; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-accent; }
+  .card {
+    @apply rounded-lg border border-white/[0.07] bg-bg-2 shadow-card;
+  }
+  .card-hover { @apply transition-transform duration-fast ease-out hover:-translate-y-0.5 hover:border-primary/30; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold
+           transition-all duration-fast ease-out select-none disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-primary { @apply btn bg-primary text-[#04121d] hover:brightness-110 active:scale-[0.98]; }
+  .btn-secondary { @apply btn border border-white/15 bg-white/[0.04] text-ink hover:border-primary/40 hover:bg-white/[0.07] active:scale-[0.98]; }
+  .btn-amber { @apply btn bg-amber text-[#241300] hover:brightness-110 active:scale-[0.98]; }
+  .btn-danger { @apply btn bg-danger text-[#2a0306] hover:brightness-110 active:scale-[0.98]; }
+  .btn-ghost { @apply btn text-muted hover:text-ink; }
+  .input {
+    @apply w-full rounded-md border border-white/12 bg-[#0a1220] px-4 py-3 text-[15px] text-ink
+           placeholder:text-muted/50 transition-colors duration-fast
+           focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30;
+  }
+  .input-error { @apply border-danger focus:border-danger focus:ring-danger/30; }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink; }
+  .field-error { @apply mt-1.5 flex items-center gap-1.5 text-sm text-danger; }
+  .section { @apply py-16 md:py-20 lg:py-24; }
+  .demo-badge {
+    @apply inline-flex items-center rounded-sm bg-amber/15 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.14em] text-amber border border-amber/30;
+  }
+  .grid-pattern {
+    background-image: url("/patterns/jobbooked-grid.svg");
+    background-repeat: repeat;
+    background-size: 480px;
+  }
+}
